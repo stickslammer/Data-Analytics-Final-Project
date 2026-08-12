@@ -9,7 +9,7 @@ An analysis of Monterey County housing prices, inventory, mortgage rates, inflat
 
 ## Project Links
 
-* [Interactive Tableau Dashboard](https://public.tableau.com/app/profile/shane.tyler/viz/Monterey_County_Annual_Analysis_2015_2025/Dashboard1)
+* [Interactive Tableau Dashboard](https://public.tableau.com/app/profile/shane.tyler/viz/Monterey_County_Annual_Analysis_2015_2025/Dashboard1_1)
 * [Jupyter Analysis Notebook](notebooks/Monterey_County_Housing_Market_Analysis.ipynb)
 * [Processed Annual Dataset](data/processed/Monterey_County_Annual_Analysis_2015_2025.csv)
 
