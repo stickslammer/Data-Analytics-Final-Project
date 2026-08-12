@@ -2,7 +2,7 @@
 
 An analysis of Monterey County housing prices, inventory, mortgage rates, inflation, and unemployment from 2015 through 2025.
 
-[![Monterey County Housing Market dashboard](images/Monterey_County_Housing_Dashboard.png)](https://public.tableau.com/app/profile/shane.tyler/viz/Monterey_County_Annual_Analysis_2015_2025/Dashboard1)
+[![Monterey County Housing Market dashboard](images/Monterey_County_Housing_Dashboard.png)](https://public.tableau.com/app/profile/shane.tyler/viz/Monterey_County_Annual_Analysis_2015_2025/Dashboard1_1)
 
 *Click the dashboard preview to open the interactive Tableau Public visualization.*
 
