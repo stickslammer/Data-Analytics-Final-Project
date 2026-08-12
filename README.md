@@ -114,7 +114,7 @@ Because the dataset contains a limited number of annual observations, the report
 
 Explore the interactive visualization:
 
-**[View the Monterey County Housing Market Dashboard](https://public.tableau.com/app/profile/shane.tyler/viz/Monterey_County_Annual_Analysis_2015_2025/Dashboard1)**
+**[View the Monterey County Housing Market Dashboard](https://public.tableau.com/app/profile/shane.tyler/viz/Monterey_County_Annual_Analysis_2015_2025/Dashboard1_1)**
 
 The dashboard presents:
 
